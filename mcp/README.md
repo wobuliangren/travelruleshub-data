@@ -48,10 +48,10 @@ python3 server.py
 
 `server.json` in this directory is the manifest for the official MCP registry
 (`io.github.wobuliangren/travelruleshub`, PyPI package `travelruleshub-mcp`
-1.0.0). Status: **built locally only — not yet submitted.** The GitHub
-repository (`wobuliangren/travelruleshub-data`) does not exist yet and the
-PyPI package is not registered; both need the site owner before anything
-can be published.
+1.0.0). Status: GitHub repository
+[`wobuliangren/travelruleshub-data`](https://github.com/wobuliangren/travelruleshub-data)
+is live; the PyPI package is built but not yet uploaded, and the Registry
+entry is not yet submitted.
 
 ## Licence
 
