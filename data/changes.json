@@ -1,0 +1,48 @@
+{
+  "site": "Travel Rules Hub",
+  "url": "https://travelruleshub.com/changelog/",
+  "entries": [
+    {
+      "date": "2026-12-09",
+      "date_display": "9 December 2026",
+      "change": "Search goes live — the topbar search now returns real results from every page (/search/), instead of reloading the home page. Search results are not indexed.",
+      "sources": "Site",
+      "page": "https://travelruleshub.com/search/"
+    },
+    {
+      "date": "2026-12-09",
+      "date_display": "9 December 2026",
+      "change": "Partner with us page published — referrals and featured placements for licensed operators; contact travelruleshub@outlook.com; topbar button added on all pages.",
+      "sources": "Site",
+      "page": "https://travelruleshub.com/partners/"
+    },
+    {
+      "date": "2026-12-09",
+      "date_display": "9 December 2026",
+      "change": "Annapurna Circuit trek published — Thorong La 5,416 m, permit total NPR 5,000 foreign / NPR 2,000 SAARC, road change, 25 altitude deaths FY 2025/26 (ACAP via Himalayan Times); package prices and daily budget held back unverified.",
+      "sources": "NTB, NTNC/ACAP, CDC Yellow Book, Himalayan Times",
+      "page": "https://travelruleshub.com/nepal/annapurna-circuit/"
+    },
+    {
+      "date": "2026-12-09",
+      "date_display": "9 December 2026",
+      "change": "Everest Base Camp trek published — 12-day route, permit totals, altitude guidance (CDC), best months; trail distance and Lukla flight price held back unverified.",
+      "sources": "NTB, UNESCO, CDC Yellow Book, Sagarmatha NP",
+      "page": "https://travelruleshub.com/nepal/everest-base-camp/"
+    },
+    {
+      "date": "2026-12-09",
+      "date_display": "9 December 2026",
+      "change": "Nepal trekking permits overview updated — Upper Mustang fee (USD 50/day), solo permits since 22 March 2026, Khumbu fee (NPR 3,000); Upper Dolpa conflict disclosed, both official figures shown.",
+      "sources": "NTB, DOI, Kathmandu Post, Himalayan Times, Himal Press, Nepali Times",
+      "page": "https://travelruleshub.com/nepal/permits/"
+    },
+    {
+      "date": "2026-12-09",
+      "date_display": "9 December 2026",
+      "change": "Nepal trekking permits overview published — TIMS, park entry and restricted-area fees, each checked against two sources.",
+      "sources": "NTB, TAAN, DNPWC, NTNC",
+      "page": "https://travelruleshub.com/nepal/permits/"
+    }
+  ]
+}
