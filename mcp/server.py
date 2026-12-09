@@ -23,10 +23,19 @@ import json
 import os
 import sys
 
-DATA_DIR = os.environ.get(
-    "TRAVELRULESHUB_DATA_DIR",
-    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"),
-)
+def _resolve_data_dir():
+    env = os.environ.get("TRAVELRULESHUB_DATA_DIR")
+    if env:
+        return env
+    here = os.path.dirname(os.path.abspath(__file__))
+    for candidate in (os.path.join(here, "..", "data"),
+                      os.path.join(here, "data")):
+        if os.path.isfile(os.path.join(candidate, "rules.json")):
+            return candidate
+    return os.path.join(here, "..", "data")
+
+
+DATA_DIR = _resolve_data_dir()
 
 TOOLS = [
     {
