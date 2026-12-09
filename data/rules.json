@@ -1,0 +1,134 @@
+{
+  "site": "Travel Rules Hub",
+  "url": "https://travelruleshub.com",
+  "method": "Every rule requires two independent official or authoritative sources; conflict = not published.",
+  "verified": "2026-12-09",
+  "rules": [
+    {
+      "id": "nepal-tims-card",
+      "topic": "Nepal TIMS card fee and guide rule",
+      "page": "https://travelruleshub.com/nepal/permits/",
+      "fact": "TIMS card NPR 2,000 for most foreign trekkers, NPR 1,000 for SAARC nationals. Under the revised TIMS rules in force since 31 March 2023, trekkers in 14 listed regions must be accompanied by a licensed trekking guide and carry a TIMS card issued through a government-registered trekking agency.",
+      "sources": [
+        "https://ntb.gov.np/plan-your-trip/before-you-come/tims-card",
+        "https://www.taan.org.np/permits/tims-permit"
+      ],
+      "verified": "2026-12-09"
+    },
+    {
+      "id": "nepal-acap",
+      "topic": "Annapurna Conservation Area permit fee",
+      "page": "https://travelruleshub.com/nepal/permits/",
+      "fact": "ACAP entry permit NPR 3,000 for most foreign trekkers, NPR 1,000 for SAARC nationals, tax included. Under-10 free. Single entry.",
+      "sources": [
+        "https://epermit.ntnc.org.np/support",
+        "https://ntb.gov.np/plan-your-trip/before-you-come/park-entry-fees"
+      ],
+      "verified": "2026-12-09"
+    },
+    {
+      "id": "nepal-mcap-gcap",
+      "topic": "Manaslu and Gauri Shankar Conservation Area permit fees",
+      "page": "https://travelruleshub.com/nepal/permits/",
+      "fact": "MCAP and GCAP entry permits NPR 3,000 for most foreign trekkers, NPR 1,000 for SAARC nationals.",
+      "sources": [
+        "https://ntb.gov.np/plan-your-trip/before-you-come/park-entry-fees",
+        "https://epermit.ntnc.org.np/support"
+      ],
+      "verified": "2026-12-09"
+    },
+    {
+      "id": "nepal-national-parks",
+      "topic": "Sagarmatha, Langtang and Makalu-Barun National Park entry fees",
+      "page": "https://travelruleshub.com/nepal/permits/",
+      "fact": "Entry permit NPR 3,000 for most foreign trekkers, NPR 1,500 for SAARC nationals, NPR 100 for Nepali nationals, per entry. Under-10 free.",
+      "sources": [
+        "https://ntb.gov.np/plan-your-trip/before-you-come/park-entry-fees",
+        "https://trade.ntb.gov.np/wp-content/uploads/2013/08/Entrance-Fees-to-Protected-Areas.pdf"
+      ],
+      "verified": "2026-12-09"
+    },
+    {
+      "id": "nepal-kanchenjunga",
+      "topic": "Kanchenjunga Conservation Area entry fee",
+      "page": "https://travelruleshub.com/nepal/permits/",
+      "fact": "Entry fee NPR 2,000 for most foreign trekkers, NPR 500 for SAARC nationals, NPR 100 for Nepali nationals.",
+      "sources": [
+        "https://ntb.gov.np/plan-your-trip/before-you-come/park-entry-fees",
+        "https://trade.ntb.gov.np/wp-content/uploads/2013/08/Entrance-Fees-to-Protected-Areas.pdf"
+      ],
+      "verified": "2026-12-09"
+    },
+    {
+      "id": "nepal-restricted-areas",
+      "topic": "Nepal restricted-area permits",
+      "page": "https://travelruleshub.com/nepal/permits/",
+      "fact": "Restricted-area permits cover 13 areas (Manaslu, Tsum Valley, Nar Phu, Humla, Taplejung, Lower Dolpa, Dolakha, Sankhuwasabha, Solukhumbu, Rasuwa, Bajhang, Mugu, Darchula). Issued by the Department of Immigration, Kalikasthan, through a registered trekking agency. Fees charged in USD.",
+      "sources": [
+        "https://ntb.gov.np/plan-your-trip/before-you-come/trekking-permit",
+        "https://www.taan.org.np/index.php/page/trekking-permit-fees"
+      ],
+      "verified": "2026-12-09"
+    },
+    {
+      "id": "nepal-upper-mustang",
+      "topic": "Upper Mustang restricted-area permit fee",
+      "page": "https://travelruleshub.com/nepal/permits/",
+      "fact": "USD 50 per person per day, no minimum, charged only for days inside the restricted zone. The old USD 500 flat fee for the first 10 days was scrapped by Cabinet decision on 18 November 2025 and gazetted on 22 December 2025. TAAN's fee page still shows the old figure.",
+      "sources": [
+        "https://ntb.gov.np/plan-your-trip/before-you-come/trekking-permit",
+        "https://nepalitimes.com/mustang-fees"
+      ],
+      "verified": "2026-12-09"
+    },
+    {
+      "id": "nepal-solo-restricted",
+      "topic": "Solo trekkers in Nepal restricted areas",
+      "page": "https://travelruleshub.com/nepal/permits/",
+      "fact": "Since 22 March 2026, one person can hold a restricted-area permit; the two-person minimum is gone. A licensed guide is still mandatory, the trip must be arranged through a registered trekking agency, and one guide may lead at most seven trekkers.",
+      "sources": [
+        "https://kathmandupost.com/national/2026/03/22/immigration-eases-rules-for-solo-trekkers-in-restricted-areas",
+        "https://thehimalayantimes.com/ampArticle/1037444"
+      ],
+      "verified": "2026-12-09"
+    },
+    {
+      "id": "nepal-khumbu-fee",
+      "topic": "Khumbu (Everest) local municipality fee",
+      "page": "https://travelruleshub.com/nepal/permits/",
+      "fact": "NPR 3,000 per person for most foreign nationals, NPR 2,000 for SAARC and Chinese nationals, children under 10 free. In force since 16 July 2024. Caveat: the municipality publishes no fee page; the figure is from its letter to TAAN as reported by Himal Press (23 July 2024) and 2026 counter evidence, and has not been re-confirmed for the 2026/27 fiscal year.",
+      "sources": [
+        "https://en.himalpress.com/entry-fee-to-everest-region-hiked-by-rs-1000/",
+        "https://theeverestholiday.com/blog/everest-base-camp-trek-permits-fees-2026-27"
+      ],
+      "verified": "2026-12-09"
+    },
+    {
+      "id": "nepal-ebc-permit-total",
+      "topic": "Everest Base Camp trek permit total",
+      "page": "https://travelruleshub.com/nepal/everest-base-camp/",
+      "fact": "Permit total for a standard Everest Base Camp trek: NPR 6,000 for most foreign trekkers (Sagarmatha National Park NPR 3,000 + Khumbu local fee NPR 3,000), or NPR 8,000 if a TIMS card (NPR 2,000) is also required; SAARC NPR 3,500 / NPR 4,500 with TIMS. Totals are arithmetic from the verified figures on the Nepal permits page. Whether TIMS applies in the Khumbu is an open conflict.",
+      "sources": [
+        "https://travelruleshub.com/nepal/permits/",
+        "https://ntb.gov.np/plan-your-trip/before-you-come/park-entry-fees"
+      ],
+      "verified": "2026-12-09"
+    },
+    {
+      "id": "nepal-annapurna-circuit-permit-total",
+      "topic": "Annapurna Circuit trek permit total",
+      "page": "https://travelruleshub.com/nepal/annapurna-circuit/",
+      "fact": "Permit total for an Annapurna Circuit trek: NPR 5,000 for most foreign trekkers (ACAP NPR 3,000 + TIMS NPR 2,000), or NPR 2,000 for SAARC nationals (ACAP NPR 1,000 + TIMS NPR 1,000). Totals are arithmetic from the verified figures on the Nepal permits page. No restricted-area permit is needed for the circuit itself.",
+      "sources": [
+        "https://travelruleshub.com/nepal/permits/",
+        "https://ntb.gov.np/plan-your-trip/before-you-come/park-entry-fees"
+      ],
+      "verified": "2026-12-09"
+    }
+  ],
+  "not_verified_yet": [
+    "Upper Dolpa restricted-area fee (NTB table says USD 50/person/day; Department of Immigration table still says USD 500 first 10 days + USD 50/day after)",
+    "TIMS card validity period (neither NTB nor TAAN publishes one)",
+    "13% VAT on national park entry fees (NTB table and DNPWC schedule silent; commercial sources mostly say counters add it)"
+  ]
+}
