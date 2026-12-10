@@ -1,62 +1,69 @@
 {
-  "site": "Travel Rules Hub",
-  "url": "https://travelruleshub.com/changelog/",
-  "entries": [
-    {
-      "date": "2026-12-10",
-      "date_display": "10 December 2026",
-      "change": "Upper Mustang trek published — restricted-area permit USD 50/person/day, solo permits since 22 March 2026, ACAP NPR 3,000/1,000, Jomsom scheduled flights suspended since October 2026; TIMS need and Cabinet decision date held back as disputed.",
-      "sources": "NTB, DOI, Kathmandu Post, Nepali Times, CDC Yellow Book",
-      "page": "https://travelruleshub.com/nepal/upper-mustang/"
-    },
-    {
-      "date": "2026-12-09",
-      "date_display": "9 December 2026",
-      "change": "Privacy policy, Terms of use and Support published — the privacy page states what little is collected and how long data is kept; footer links added on all pages. Written for the ChatGPT app submission.",
-      "sources": "Site",
-      "page": "https://travelruleshub.com/privacy/"
-    },
-    {
-      "date": "2026-12-09",
-      "date_display": "9 December 2026",
-      "change": "Search goes live — the topbar search now returns real results from every page (/search/), instead of reloading the home page. Search results are not indexed.",
-      "sources": "Site",
-      "page": "https://travelruleshub.com/search/"
-    },
-    {
-      "date": "2026-12-09",
-      "date_display": "9 December 2026",
-      "change": "Partner with us page published — referrals and featured placements for licensed operators; contact travelruleshub@outlook.com; topbar button added on all pages.",
-      "sources": "Site",
-      "page": "https://travelruleshub.com/partners/"
-    },
-    {
-      "date": "2026-12-09",
-      "date_display": "9 December 2026",
-      "change": "Annapurna Circuit trek published — Thorong La 5,416 m, permit total NPR 5,000 foreign / NPR 2,000 SAARC, road change, 25 altitude deaths FY 2025/26 (ACAP via Himalayan Times); package prices and daily budget held back unverified.",
-      "sources": "NTB, NTNC/ACAP, CDC Yellow Book, Himalayan Times",
-      "page": "https://travelruleshub.com/nepal/annapurna-circuit/"
-    },
-    {
-      "date": "2026-12-09",
-      "date_display": "9 December 2026",
-      "change": "Everest Base Camp trek published — 12-day route, permit totals, altitude guidance (CDC), best months; trail distance and Lukla flight price held back unverified.",
-      "sources": "NTB, UNESCO, CDC Yellow Book, Sagarmatha NP",
-      "page": "https://travelruleshub.com/nepal/everest-base-camp/"
-    },
-    {
-      "date": "2026-12-09",
-      "date_display": "9 December 2026",
-      "change": "Nepal trekking permits overview updated — Upper Mustang fee (USD 50/day), solo permits since 22 March 2026, Khumbu fee (NPR 3,000); Upper Dolpa conflict disclosed, both official figures shown.",
-      "sources": "NTB, DOI, Kathmandu Post, Himalayan Times, Himal Press, Nepali Times",
-      "page": "https://travelruleshub.com/nepal/permits/"
-    },
-    {
-      "date": "2026-12-09",
-      "date_display": "9 December 2026",
-      "change": "Nepal trekking permits overview published — TIMS, park entry and restricted-area fees, each checked against two sources.",
-      "sources": "NTB, TAAN, DNPWC, NTNC",
-      "page": "https://travelruleshub.com/nepal/permits/"
-    }
-  ]
+ "site": "Travel Rules Hub",
+ "url": "https://travelruleshub.com/changelog/",
+ "entries": [
+  {
+   "date": "2026-12-10",
+   "date_display": "10 December 2026",
+   "change": "Everest Base Camp trek cost published — independent total about USD 1,350–2,200 for 12 days; Lukla flights about USD 500 return, guide USD 25–35 a day, teahouses USD 25–55 a day; Ramechhap transfer price and Kathmandu hotel costs held back as unverified.",
+   "sources": "Uncover Nepal, The Pricer, Trek and Tour Nepal, MountainKick",
+   "page": "https://travelruleshub.com/nepal/everest-base-camp/cost/"
+  },
+  {
+   "date": "2026-12-10",
+   "date_display": "10 December 2026",
+   "change": "Upper Mustang trek published — restricted-area permit USD 50/person/day, solo permits since 22 March 2026, ACAP NPR 3,000/1,000, Jomsom scheduled flights suspended since October 2026; TIMS need and Cabinet decision date held back as disputed.",
+   "sources": "NTB, DOI, Kathmandu Post, Nepali Times, CDC Yellow Book",
+   "page": "https://travelruleshub.com/nepal/upper-mustang/"
+  },
+  {
+   "date": "2026-12-09",
+   "date_display": "9 December 2026",
+   "change": "Privacy policy, Terms of use and Support published — the privacy page states what little is collected and how long data is kept; footer links added on all pages. Written for the ChatGPT app submission.",
+   "sources": "Site",
+   "page": "https://travelruleshub.com/privacy/"
+  },
+  {
+   "date": "2026-12-09",
+   "date_display": "9 December 2026",
+   "change": "Search goes live — the topbar search now returns real results from every page (/search/), instead of reloading the home page. Search results are not indexed.",
+   "sources": "Site",
+   "page": "https://travelruleshub.com/search/"
+  },
+  {
+   "date": "2026-12-09",
+   "date_display": "9 December 2026",
+   "change": "Partner with us page published — referrals and featured placements for licensed operators; contact travelruleshub@outlook.com; topbar button added on all pages.",
+   "sources": "Site",
+   "page": "https://travelruleshub.com/partners/"
+  },
+  {
+   "date": "2026-12-09",
+   "date_display": "9 December 2026",
+   "change": "Annapurna Circuit trek published — Thorong La 5,416 m, permit total NPR 5,000 foreign / NPR 2,000 SAARC, road change, 25 altitude deaths FY 2025/26 (ACAP via Himalayan Times); package prices and daily budget held back unverified.",
+   "sources": "NTB, NTNC/ACAP, CDC Yellow Book, Himalayan Times",
+   "page": "https://travelruleshub.com/nepal/annapurna-circuit/"
+  },
+  {
+   "date": "2026-12-09",
+   "date_display": "9 December 2026",
+   "change": "Everest Base Camp trek published — 12-day route, permit totals, altitude guidance (CDC), best months; trail distance and Lukla flight price held back unverified.",
+   "sources": "NTB, UNESCO, CDC Yellow Book, Sagarmatha NP",
+   "page": "https://travelruleshub.com/nepal/everest-base-camp/"
+  },
+  {
+   "date": "2026-12-09",
+   "date_display": "9 December 2026",
+   "change": "Nepal trekking permits overview updated — Upper Mustang fee (USD 50/day), solo permits since 22 March 2026, Khumbu fee (NPR 3,000); Upper Dolpa conflict disclosed, both official figures shown.",
+   "sources": "NTB, DOI, Kathmandu Post, Himalayan Times, Himal Press, Nepali Times",
+   "page": "https://travelruleshub.com/nepal/permits/"
+  },
+  {
+   "date": "2026-12-09",
+   "date_display": "9 December 2026",
+   "change": "Nepal trekking permits overview published — TIMS, park entry and restricted-area fees, each checked against two sources.",
+   "sources": "NTB, TAAN, DNPWC, NTNC",
+   "page": "https://travelruleshub.com/nepal/permits/"
+  }
+ ]
 }
