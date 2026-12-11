@@ -57,8 +57,8 @@ files).
 
 ## Status
 
-Built locally 2026-12-09. The GitHub repository
-(`wobuliangren/travelruleshub-data`) has **not** been created yet and the
-PyPI package (`travelruleshub-mcp`) has **not** been registered; both need
-the site owner before this mirror can be published or submitted to any
-directory.
+Built locally 2026-12-09. Live since 2026-12-09: the GitHub repository
+(`wobuliangren/travelruleshub-data`) is public, release v1.0.0 published
+2026-12-10, archived on Zenodo as DOI 10.5281/zenodo.25028182; the PyPI
+package (`travelruleshub-mcp` 1.0.0) is live and the MCP server is published
+on the MCP Registry. RapidAPI listing live; ChatGPT app submission in review.
