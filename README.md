@@ -19,8 +19,8 @@ https://travelruleshub.com/method/
 
 | File | Contents |
 |---|---|
-| [`data/rules.json`](data/rules.json) | The 11 verified rules: id, topic, page URL, fact, official sources, per-record last-verified date — plus the `not_verified_yet` list. Verbatim copy of https://travelruleshub.com/data/rules.json, verified 2026-12-09. |
-| [`data/rules.csv`](data/rules.csv) | The same 11 rules, flattened for spreadsheets. |
+| [`data/rules.json`](data/rules.json) | The 15 verified rules: id, topic, page URL, fact, official sources, per-record last-verified date — plus the `not_verified_yet` list. Verbatim copy of https://travelruleshub.com/data/rules.json, verified 2026-12-14. |
+| [`data/rules.csv`](data/rules.csv) | The same 15 rules, flattened for spreadsheets. |
 | [`data/changes.json`](data/changes.json) | The verified change log from the site (new rule pages, fee updates), newest first. |
 
 This repository is a **snapshot mirror**. The live site is canonical and
@@ -52,7 +52,7 @@ assistants: `list_rules`, `get_rule`, `list_changes`. It reads the bundled
 
 Travel Rules Hub. "Nepal Trekking Permits, Everest Base Camp and Annapurna
 Circuit Rules." https://travelruleshub.com — dataset last verified
-2026-12-09 (each record carries its own last-verified date; see the data
+2026-12-14 (each record carries its own last-verified date; see the data
 files).
 
 ## Status
