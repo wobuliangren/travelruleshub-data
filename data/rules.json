@@ -2,7 +2,7 @@
  "site": "Travel Rules Hub",
  "url": "https://travelruleshub.com",
  "method": "Every rule requires two independent official or authoritative sources; conflict = not published.",
- "verified": "2026-12-14",
+ "verified": "2026-12-18",
  "rules": [
   {
    "id": "nepal-tims-card",
@@ -135,6 +135,17 @@
     "https://ntb.gov.np/plan-your-trip/before-you-come/park-entry-fees"
    ],
    "verified": "2026-12-14"
+  },
+  {
+   "id": "nepal-manaslu-circuit-permit-total",
+   "topic": "Manaslu Circuit permit costs",
+   "page": "https://travelruleshub.com/nepal/manaslu-circuit/",
+   "fact": "Manaslu restricted-area permit USD 100 per person for the first 7 days September-November then USD 15/day; USD 75 then USD 10/day December-August, counted on days inside the restricted zone (typical 8 days = USD 115 autumn). Plus MCAP and ACAP NPR 3,000 each foreign / NPR 1,000 each SAARC, tax included, under-10 free. Licensed guide and registered agency compulsory; solo permits since 22 March 2026, max seven trekkers per guide. Whether TIMS is also required is disputed; budget NPR 2,000.",
+   "sources": [
+    "https://ntb.gov.np/plan-your-trip/before-you-come/trekking-permit",
+    "https://www.immigration.gov.np/"
+   ],
+   "verified": "2026-12-17"
   },
   {
    "id": "sri-lanka-eta-free-list",
