@@ -3,6 +3,13 @@
  "url": "https://travelruleshub.com/changelog/",
  "entries": [
   {
+   "date": "2026-12-18",
+   "date_display": "18 December 2026",
+   "change": "Manaslu Circuit permit costs added to dataset (16 rules): restricted-area USD 100/75 first week + USD 15/10 per day, MCAP+ACAP NPR 3,000 each, TIMS disputed budget NPR 2,000.",
+   "sources": "NTB, Department of Immigration",
+   "page": "https://travelruleshub.com/nepal/manaslu-circuit/"
+  },
+  {
    "date": "2026-12-14",
    "date_display": "14 December 2026",
    "change": "Sri Lanka ETA published — free tourist ETA for nationals of 40 countries since 25 May 2026 (application still required), US$50 for most others, 30 days double entry, extensions to 270 days, transit free; entry-window conflict (3 vs 6 months) and on-arrival pricing held back unverified.",
