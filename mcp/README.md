@@ -51,8 +51,10 @@ python3 server.py
 1.0.0). Status: GitHub repository
 [`wobuliangren/travelruleshub-data`](https://github.com/wobuliangren/travelruleshub-data)
 is live; the PyPI package `travelruleshub-mcp` 1.0.0 is live; the Registry
-entry is live (status active, isLatest true, published 2026-12-09); the
-remote endpoint is https://travelruleshub-mcp.pages.dev/mcp; the ChatGPT app
+entry is live (status active, isLatest true, published 2026-12-09, v1.0.0
+packages-only); the remote endpoint is https://travelruleshub-mcp.pages.dev/mcp
+(streamable-http, 4 tools). `server.json` v1.0.1 adds that endpoint under
+`remotes` and is validated, pending the next registry publish; the ChatGPT app
 was submitted for review on 2026-12-09 (In review, app
 `plugin_asdk_app_6b1921385008819194d561ee1e75dd0a`).
 
